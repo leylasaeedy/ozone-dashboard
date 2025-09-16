@@ -1,0 +1,31 @@
+.card {
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+
+  h3 {
+    margin: 0 0 6px 0;
+    font-size: 1rem;
+  }
+
+  &__price {
+    font-weight: 700;
+  }
+
+  &__meta {
+    font-size: 0.85rem;
+  }
+
+  &__content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 8px;
+  }
+
+  &__image {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+  }
+}

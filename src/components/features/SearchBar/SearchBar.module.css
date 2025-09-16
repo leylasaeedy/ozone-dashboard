@@ -1,0 +1,9 @@
+.input {
+  background: transparent;
+  outline: none;
+  color: inherit;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  padding: 8px;
+  min-width: 400px;
+}
